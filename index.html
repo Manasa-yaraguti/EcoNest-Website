@@ -1,0 +1,1460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="EcoNest - Discover practical ways to make everyday life more sustainable. Small changes for greener living." />
+  <meta name="keywords" content="sustainability, green living, eco-friendly, zero waste, energy saving, climate action" />
+  <meta name="theme-color" content="#2D6A4F" />
+  <title>EcoNest – Sustainable Living | Small Changes. Greener Living.</title>
+  
+  <!-- Google Fonts Preconnect & Styles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Screen Reader Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- =========================================================================
+       1. NAVIGATION BAR
+       ========================================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <!-- Brand Logo -->
+      <a href="#home" class="brand-logo" aria-label="EcoNest Home">
+        <span class="logo-icon-wrapper" aria-hidden="true">
+          <svg class="logo-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 28C16 28 4 23.5 4 13.5C4 8.5 8 4 14 4C14.5 4 15.5 4.2 16 4.5C16.5 4.2 17.5 4 18 4C24 4 28 8.5 28 13.5C28 23.5 16 28 16 28Z" fill="currentColor" fill-opacity="0.2" />
+            <path d="M16 28C16 28 6 22 6 13C6 8.5 9.5 5 14.5 5C15 5 15.6 5.1 16 5.3C16.4 5.1 17 5 17.5 5C22.5 5 26 8.5 26 13C26 22 16 28 16 28Z" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M16 26V11" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M16 16C19 14.5 21.5 12 21.5 9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path d="M16 20C13 18.5 10.5 16 10.5 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">Eco<span class="brand-accent">Nest</span></span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#solutions" class="nav-link">Solutions</a></li>
+          <li><a href="#tips" class="nav-link">Tips</a></li>
+          <li><a href="#impact" class="nav-link">Impact</a></li>
+          <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+          <li><a href="#testimonials" class="nav-link">Stories</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Action CTA & Mobile Toggle -->
+      <div class="header-actions">
+        <a href="#cta" class="btn btn-primary btn-sm header-cta" id="nav-get-started-btn">Get Started</a>
+        <button class="hamburger-btn" id="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer-overlay" id="drawer-overlay" aria-hidden="true"></div>
+  <aside class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile Navigation" aria-hidden="true">
+    <div class="drawer-header">
+      <div class="brand-logo">
+        <span class="logo-icon-wrapper" aria-hidden="true">
+          <svg class="logo-icon" viewBox="0 0 32 32" fill="none">
+            <path d="M16 28C16 28 6 22 6 13C6 8.5 9.5 5 14.5 5C15 5 15.6 5.1 16 5.3C16.4 5.1 17 5 17.5 5C22.5 5 26 8.5 26 13C26 22 16 28 16 28Z" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M16 26V11" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">Eco<span class="brand-accent">Nest</span></span>
+      </div>
+      <button class="drawer-close-btn" id="drawer-close-btn" aria-label="Close navigation menu">
+        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li><a href="#home" class="mobile-nav-link active">Home</a></li>
+      <li><a href="#about" class="mobile-nav-link">About</a></li>
+      <li><a href="#solutions" class="mobile-nav-link">Solutions</a></li>
+      <li><a href="#tips" class="mobile-nav-link">Tips</a></li>
+      <li><a href="#impact" class="mobile-nav-link">Impact</a></li>
+      <li><a href="#how-it-works" class="mobile-nav-link">How It Works</a></li>
+      <li><a href="#testimonials" class="mobile-nav-link">Stories</a></li>
+      <li><a href="#faq" class="mobile-nav-link">FAQ</a></li>
+      <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+    </ul>
+    <div class="drawer-footer">
+      <a href="#cta" class="btn btn-primary btn-block mobile-cta-btn">Get Started</a>
+      <p class="drawer-fictional-tag">Fictional Sustainability Platform Demo</p>
+    </div>
+  </aside>
+
+  <!-- =========================================================================
+       MAIN CONTENT
+       ========================================================================= -->
+  <main id="main-content">
+
+    <!-- =======================================================================
+         2. HERO SECTION
+         ======================================================================= -->
+    <section class="hero-section" id="home" aria-labelledby="hero-title">
+      <div class="hero-bg-shapes" aria-hidden="true">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+      </div>
+      
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-badge animate-fade-in">
+            <span class="badge-dot"></span>
+            <span class="badge-text">🌱 Sustainable Living Made Practical</span>
+          </div>
+          
+          <h1 class="hero-title animate-slide-up" id="hero-title">
+            Small Changes. <br />
+            <span class="text-gradient">Greener Living.</span>
+          </h1>
+          
+          <p class="hero-subtitle animate-slide-up delay-1">
+            Discover simple, practical ways to make everyday life more sustainable. Transform small daily choices into lasting environmental change.
+          </p>
+          
+          <div class="hero-cta-group animate-slide-up delay-2">
+            <a href="#solutions" class="btn btn-primary btn-lg">
+              Explore Sustainable Solutions
+              <svg class="btn-arrow" viewBox="0 0 20 20" fill="currentColor" width="18" height="18" aria-hidden="true">
+                <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
+              </svg>
+            </a>
+            <a href="#about" class="btn btn-secondary btn-lg">Learn More</a>
+          </div>
+
+          <!-- Hero Highlights / Mini Stats -->
+          <div class="hero-highlights animate-slide-up delay-3">
+            <div class="hero-pill">
+              <span class="pill-icon">✨</span>
+              <span>100% Practical Advice</span>
+            </div>
+            <div class="hero-pill">
+              <span class="pill-icon">🌍</span>
+              <span>Community Driven</span>
+            </div>
+            <div class="hero-pill">
+              <span class="pill-icon">🌿</span>
+              <span>Zero Guilt, Pure Action</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual / Rich CSS Art & Badges -->
+        <div class="hero-visual-wrapper animate-fade-in delay-2">
+          <div class="hero-visual-card">
+            <!-- Organic Visual Centerpiece SVG -->
+            <div class="nature-illustration" aria-label="Illustration depicting sustainable living and harmony with nature">
+              <svg viewBox="0 0 420 380" fill="none" xmlns="http://www.w3.org/2000/svg" class="hero-svg">
+                <defs>
+                  <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#52B788" />
+                    <stop offset="100%" stop-color="#2D6A4F" />
+                  </linearGradient>
+                  <linearGradient id="sunGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#F3C053" />
+                    <stop offset="100%" stop-color="#E76F51" />
+                  </linearGradient>
+                  <linearGradient id="earthGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#D8F3DC" />
+                    <stop offset="100%" stop-color="#B7E4C7" />
+                  </linearGradient>
+                </defs>
+                
+                <!-- Background decorative rings -->
+                <circle cx="210" cy="200" r="140" fill="url(#earthGrad)" opacity="0.45" />
+                <circle cx="210" cy="200" r="110" stroke="#52B788" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.6" />
+                
+                <!-- Gentle Sun -->
+                <circle cx="110" cy="100" r="28" fill="url(#sunGrad)" />
+                <path d="M110 60V50M110 150V140M60 100H50M170 100H160M75 65L68 58M145 135L152 142M75 135L68 142M145 65L152 58" stroke="#F3C053" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+
+                <!-- Eco Home / Tree Geometry -->
+                <path d="M210 130L290 200H130L210 130Z" fill="#2D6A4F" opacity="0.9" />
+                <rect x="155" y="200" width="110" height="90" rx="8" fill="#F8F9FA" stroke="#2D6A4F" stroke-width="3" />
+                <rect x="195" y="235" width="30" height="55" rx="4" fill="#52B788" />
+                <!-- Windows -->
+                <rect x="168" y="215" width="22" height="22" rx="4" fill="#D8F3DC" stroke="#2D6A4F" stroke-width="2" />
+                <rect x="230" y="215" width="22" height="22" rx="4" fill="#D8F3DC" stroke="#2D6A4F" stroke-width="2" />
+                <!-- Solar Roof Panel -->
+                <path d="M210 148L265 195H155L210 148Z" fill="#1B4332" opacity="0.8" />
+                <line x1="210" y1="148" x2="210" y2="195" stroke="#74C69D" stroke-width="1.5" />
+                <line x1="182" y1="172" x2="238" y2="172" stroke="#74C69D" stroke-width="1.5" />
+
+                <!-- Tree on the side -->
+                <rect x="95" y="235" width="10" height="55" rx="2" fill="#8D6E63" />
+                <circle cx="100" cy="220" r="32" fill="url(#leafGrad)" />
+                <circle cx="115" cy="205" r="24" fill="#74C69D" opacity="0.8" />
+
+                <!-- Wind turbine minimalist -->
+                <line x1="325" y1="160" x2="325" y2="290" stroke="#74C69D" stroke-width="3.5" stroke-linecap="round" />
+                <circle cx="325" cy="160" r="6" fill="#1B4332" />
+                <line x1="325" y1="160" x2="325" y2="115" stroke="#52B788" stroke-width="3" stroke-linecap="round" />
+                <line x1="325" y1="160" x2="286" y2="182" stroke="#52B788" stroke-width="3" stroke-linecap="round" />
+                <line x1="325" y1="160" x2="364" y2="182" stroke="#52B788" stroke-width="3" stroke-linecap="round" />
+
+                <!-- Sprout Ground Base -->
+                <path d="M70 290C120 282 290 282 350 290C360 291 365 298 360 305C330 325 100 325 60 305C55 298 60 291 70 290Z" fill="#D8F3DC" />
+                <path d="M210 290Q220 270 235 272Q225 285 210 290Z" fill="#2D6A4F" />
+                <path d="M210 290Q200 273 188 277Q198 287 210 290Z" fill="#52B788" />
+              </svg>
+            </div>
+
+            <!-- Floating Eco Badges -->
+            <div class="floating-badge badge-top-right">
+              <div class="badge-icon-wrap">🍃</div>
+              <div>
+                <span class="badge-strong">-40% Waste</span>
+                <span class="badge-sub">Simple habit shifts</span>
+              </div>
+            </div>
+
+            <div class="floating-badge badge-bottom-left">
+              <div class="badge-icon-wrap">⚡</div>
+              <div>
+                <span class="badge-strong">Clean Energy</span>
+                <span class="badge-sub">Smart home tips</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         3. ABOUT ECONEST
+         ======================================================================= -->
+    <section class="about-section section-padding" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-grid">
+          <!-- Left Column: Visual Card -->
+          <div class="about-visual-column">
+            <div class="about-image-card">
+              <div class="about-art-container">
+                <div class="art-circle-bg"></div>
+                <div class="art-card-content">
+                  <div class="art-icon-circle">
+                    <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                      <path d="M2 17l10 5 10-5"></path>
+                      <path d="M2 12l10 5 10-5"></path>
+                    </svg>
+                  </div>
+                  <h3 class="art-card-title">Action Over Perfection</h3>
+                  <p class="art-card-desc">We believe sustainability isn't an all-or-nothing milestone—it's thousands of everyday micro-choices made consistently.</p>
+                  
+                  <div class="art-stats-row">
+                    <div class="art-stat-item">
+                      <span class="stat-number">100%</span>
+                      <span class="stat-label">Accessible Tips</span>
+                    </div>
+                    <div class="art-stat-divider"></div>
+                    <div class="art-stat-item">
+                      <span class="stat-number">0 Cost</span>
+                      <span class="stat-label">To Get Started</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- About Floating Info Pill -->
+              <div class="about-pill">
+                <span class="about-pill-icon">💡</span>
+                <div>
+                  <strong>Simple Step Philosophy</strong>
+                  <p>Practical routines that fit busy lifestyles.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Structured Text -->
+          <div class="about-text-column">
+            <div class="section-tag">
+              <span class="tag-icon">🌱</span> About EcoNest
+            </div>
+            <h2 class="section-title" id="about-heading">
+              Building a Sustainable Future, <span class="text-gradient">One Home at a Time.</span>
+            </h2>
+            
+            <p class="about-lead">
+              EcoNest is an educational platform committed to demystifying green living. We translate complex environmental concepts into realistic, achievable actions for everyday individuals and families.
+            </p>
+
+            <!-- Pillar Cards / Subsections -->
+            <div class="about-pillars">
+              <article class="pillar-card">
+                <div class="pillar-icon-box">
+                  <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M12 16v-4"></path>
+                    <path d="M12 8h.01"></path>
+                  </svg>
+                </div>
+                <div class="pillar-content">
+                  <h3 class="pillar-title">Who We Are</h3>
+                  <p class="pillar-text">
+                    A fictional initiative and community resource designed to prove that eco-conscious habits are empowering, budget-friendly, and accessible to anyone—from students in dorms to growing households.
+                  </p>
+                </div>
+              </article>
+
+              <article class="pillar-card">
+                <div class="pillar-icon-box">
+                  <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none">
+                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                  </svg>
+                </div>
+                <div class="pillar-content">
+                  <h3 class="pillar-title">Our Mission</h3>
+                  <p class="pillar-text">
+                    To eliminate barriers to eco-friendly living by providing actionable, evidence-based guidance, realistic habits, and positive encouragement for everyday lifestyle shifts.
+                  </p>
+                </div>
+              </article>
+
+              <article class="pillar-card">
+                <div class="pillar-icon-box">
+                  <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none">
+                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                    <circle cx="12" cy="12" r="3"></circle>
+                  </svg>
+                </div>
+                <div class="pillar-content">
+                  <h3 class="pillar-title">Our Vision</h3>
+                  <p class="pillar-text">
+                    A world where thoughtful consumption, resource preservation, and environmental stewardship are effortless, second-nature standards in every modern household.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         4. SUSTAINABLE SOLUTIONS
+         ======================================================================= -->
+    <section class="solutions-section section-padding bg-subtle" id="solutions" aria-labelledby="solutions-heading">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-tag">
+            <span class="tag-icon">🌿</span> Core Pillars
+          </div>
+          <h2 class="section-title" id="solutions-heading">
+            Simple Solutions for <span class="text-gradient">Everyday Living</span>
+          </h2>
+          <p class="section-subtitle">
+            Explore focused guides and sustainable frameworks crafted to seamlessly integrate into your daily routine.
+          </p>
+        </div>
+
+        <div class="solutions-grid">
+          <!-- Card 1: Sustainable Home -->
+          <article class="solution-card" data-solution="home">
+            <div class="solution-header">
+              <div class="solution-icon-wrapper">
+                <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                  <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                </svg>
+              </div>
+              <span class="solution-badge">Home & Energy</span>
+            </div>
+            <h3 class="solution-title">Sustainable Home</h3>
+            <p class="solution-desc">
+              Transform your living space with energy-efficient routines, eco-safe cleaning alternatives, and conscious heating and water setups.
+            </p>
+            <ul class="solution-points">
+              <li>Smart temperature & vampire power control</li>
+              <li>Natural DIY non-toxic cleaning agents</li>
+              <li>Water aeration and efficient laundry habits</li>
+            </ul>
+            <div class="solution-footer">
+              <button class="btn-link-action open-solution-modal-btn" data-solution-type="home" aria-label="Learn more about Sustainable Home solutions">
+                Learn More
+                <svg viewBox="0 0 20 20" fill="currentColor" width="16" height="16" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M12.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-2.293-2.293a1 1 0 010-1.414z" clip-rule="evenodd"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 2: Eco-Friendly Travel -->
+          <article class="solution-card" data-solution="travel">
+            <div class="solution-header">
+              <div class="solution-icon-wrapper">
+                <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="5.5" cy="17.5" r="3.5"></circle>
+                  <circle cx="18.5" cy="17.5" r="3.5"></circle>
+                  <path d="M15 6a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm-3 11.5L9 9l3-3 2 3h4"></path>
+                </svg>
+              </div>
+              <span class="solution-badge">Mobility & Transit</span>
+            </div>
+            <h3 class="solution-title">Eco-Friendly Travel</h3>
+            <p class="solution-desc">
+              Reduce your transportation carbon footprint through active commuting, micro-mobility, combined trips, and smarter travel choices.
+            </p>
+            <ul class="solution-points">
+              <li>Cycling and walking for trips under 2 miles</li>
+              <li>Carpooling and shared transit adoption</li>
+              <li>Mindful route planning to conserve fuel</li>
+            </ul>
+            <div class="solution-footer">
+              <button class="btn-link-action open-solution-modal-btn" data-solution-type="travel" aria-label="Learn more about Eco-Friendly Travel solutions">
+                Learn More
+                <svg viewBox="0 0 20 20" fill="currentColor" width="16" height="16" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M12.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-2.293-2.293a1 1 0 010-1.414z" clip-rule="evenodd"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 3: Responsible Consumption -->
+          <article class="solution-card" data-solution="consumption">
+            <div class="solution-header">
+              <div class="solution-icon-wrapper">
+                <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+              </div>
+              <span class="solution-badge">Mindful Shopping</span>
+            </div>
+            <h3 class="solution-title">Responsible Consumption</h3>
+            <p class="solution-desc">
+              Adopt conscious buying practices, prioritize durable and circular goods, and embrace the power of quality over disposable convenience.
+            </p>
+            <ul class="solution-points">
+              <li>Applying the 30-day purchase pause rule</li>
+              <li>Thrifting, secondhand, and swap networks</li>
+              <li>Choosing repairable, ethical materials</li>
+            </ul>
+            <div class="solution-footer">
+              <button class="btn-link-action open-solution-modal-btn" data-solution-type="consumption" aria-label="Learn more about Responsible Consumption solutions">
+                Learn More
+                <svg viewBox="0 0 20 20" fill="currentColor" width="16" height="16" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M12.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-2.293-2.293a1 1 0 010-1.414z" clip-rule="evenodd"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 4: Waste Reduction -->
+          <article class="solution-card" data-solution="waste">
+            <div class="solution-header">
+              <div class="solution-icon-wrapper">
+                <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="3 6 5 6 21 6"></polyline>
+                  <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+                  <line x1="10" y1="11" x2="10" y2="17"></line>
+                  <line x1="14" y1="11" x2="14" y2="17"></line>
+                </svg>
+              </div>
+              <span class="solution-badge">Zero Waste</span>
+            </div>
+            <h3 class="solution-title">Waste Reduction</h3>
+            <p class="solution-desc">
+              Minimize your trash output with practical composting setups, plastic-free swaps, and creative repurposing techniques for everyday items.
+            </p>
+            <ul class="solution-points">
+              <li>Apartment-friendly countertop composting</li>
+              <li>Refillable pantry containers & bulk goods</li>
+              <li>Elimination of single-use kitchen wraps</li>
+            </ul>
+            <div class="solution-footer">
+              <button class="btn-link-action open-solution-modal-btn" data-solution-type="waste" aria-label="Learn more about Waste Reduction solutions">
+                Learn More
+                <svg viewBox="0 0 20 20" fill="currentColor" width="16" height="16" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M12.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-2.293-2.293a1 1 0 010-1.414z" clip-rule="evenodd"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         5. SUSTAINABILITY TIPS
+         ======================================================================= -->
+    <section class="tips-section section-padding" id="tips" aria-labelledby="tips-heading">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-tag">
+            <span class="tag-icon">⚡</span> Daily Actions
+          </div>
+          <h2 class="section-title" id="tips-heading">
+            Easy Changes You Can <span class="text-gradient">Start Today</span>
+          </h2>
+          <p class="section-subtitle">
+            Six high-impact, simple steps that require minimal investment but deliver noticeable ecological benefits.
+          </p>
+          
+          <!-- Category Filter Bar -->
+          <div class="tips-filter-bar" role="tablist" aria-label="Filter sustainability tips by category">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Actions (6)</button>
+            <button class="filter-btn" data-filter="daily" role="tab" aria-selected="false">Daily Habits</button>
+            <button class="filter-btn" data-filter="utilities" role="tab" aria-selected="false">Water & Energy</button>
+            <button class="filter-btn" data-filter="consumption" role="tab" aria-selected="false">Food & Shopping</button>
+          </div>
+        </div>
+
+        <!-- 6 Practical Tips Cards -->
+        <div class="tips-grid" id="tips-grid">
+          
+          <!-- Tip 1: Reduce single-use plastics -->
+          <article class="tip-card" data-category="daily">
+            <div class="tip-top-meta">
+              <span class="tip-category-pill">Daily Habits</span>
+              <span class="tip-impact-badge high">High Impact</span>
+            </div>
+            <div class="tip-icon-row">
+              <div class="tip-icon-box">
+                <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none">
+                  <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                </svg>
+              </div>
+              <h3 class="tip-title">Reduce Single-Use Plastics</h3>
+            </div>
+            <p class="tip-desc">
+              Carry a reusable stainless water bottle, keep cloth shopping bags near your door, and choose produce without unnecessary plastic wrapping.
+            </p>
+            <div class="tip-action-box">
+              <span class="action-label">Quick Action:</span>
+              <span class="action-text">Keep a fold-up tote bag in your everyday backpack or purse.</span>
+            </div>
+            <button class="btn-pledge-action" data-tip-id="tip-1" aria-label="Pledge to reduce single-use plastics">
+              <span class="pledge-icon">🌱</span>
+              <span class="pledge-text">I'll Try This</span>
+            </button>
+          </article>
+
+          <!-- Tip 2: Save water -->
+          <article class="tip-card" data-category="utilities">
+            <div class="tip-top-meta">
+              <span class="tip-category-pill">Water & Energy</span>
+              <span class="tip-impact-badge medium">Medium Impact</span>
+            </div>
+            <div class="tip-icon-row">
+              <div class="tip-icon-box">
+                <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none">
+                  <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
+                </svg>
+              </div>
+              <h3 class="tip-title">Save Water</h3>
+            </div>
+            <p class="tip-desc">
+              Turn off taps while brushing teeth, take timed 5-minute showers, and fix dripping faucets immediately to conserve thousands of gallons yearly.
+            </p>
+            <div class="tip-action-box">
+              <span class="action-label">Quick Action:</span>
+              <span class="action-text">Set a 5-minute song playlist for morning showers.</span>
+            </div>
+            <button class="btn-pledge-action" data-tip-id="tip-2" aria-label="Pledge to save water">
+              <span class="pledge-icon">🌱</span>
+              <span class="pledge-text">I'll Try This</span>
+            </button>
+          </article>
+
+          <!-- Tip 3: Save energy -->
+          <article class="tip-card" data-category="utilities">
+            <div class="tip-top-meta">
+              <span class="tip-category-pill">Water & Energy</span>
+              <span class="tip-impact-badge high">High Impact</span>
+            </div>
+            <div class="tip-icon-row">
+              <div class="tip-icon-box">
+                <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none">
+                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                </svg>
+              </div>
+              <h3 class="tip-title">Save Energy</h3>
+            </div>
+            <p class="tip-desc">
+              Switch to warm LED light bulbs, unplug idle electronics using power strips to eliminate phantom drain, and maximize natural sunlight.
+            </p>
+            <div class="tip-action-box">
+              <span class="action-label">Quick Action:</span>
+              <span class="action-text">Plug entertainment setups into a switchable power strip.</span>
+            </div>
+            <button class="btn-pledge-action" data-tip-id="tip-3" aria-label="Pledge to save energy">
+              <span class="pledge-icon">🌱</span>
+              <span class="pledge-text">I'll Try This</span>
+            </button>
+          </article>
+
+          <!-- Tip 4: Reuse and repair -->
+          <article class="tip-card" data-category="daily">
+            <div class="tip-top-meta">
+              <span class="tip-category-pill">Daily Habits</span>
+              <span class="tip-impact-badge medium">Medium Impact</span>
+            </div>
+            <div class="tip-icon-row">
+              <div class="tip-icon-box">
+                <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                </svg>
+              </div>
+              <h3 class="tip-title">Reuse and Repair</h3>
+            </div>
+            <p class="tip-desc">
+              Mend loose seams, repurpose glass food jars for pantry storage, and learn basic maintenance before discarding damaged household goods.
+            </p>
+            <div class="tip-action-box">
+              <span class="action-label">Quick Action:</span>
+              <span class="action-text">Save your next salsa or pasta sauce glass jar for pantry staples.</span>
+            </div>
+            <button class="btn-pledge-action" data-tip-id="tip-4" aria-label="Pledge to reuse and repair">
+              <span class="pledge-icon">🌱</span>
+              <span class="pledge-text">I'll Try This</span>
+            </button>
+          </article>
+
+          <!-- Tip 5: Choose local products -->
+          <article class="tip-card" data-category="consumption">
+            <div class="tip-top-meta">
+              <span class="tip-category-pill">Food & Shopping</span>
+              <span class="tip-impact-badge high">High Impact</span>
+            </div>
+            <div class="tip-icon-row">
+              <div class="tip-icon-box">
+                <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <h3 class="tip-title">Choose Local Products</h3>
+            </div>
+            <p class="tip-desc">
+              Shop at weekend farmers markets, select in-season produce, and back local makers to slash long-distance transport emissions.
+            </p>
+            <div class="tip-action-box">
+              <span class="action-label">Quick Action:</span>
+              <span class="action-text">Buy 3 seasonal fruits or vegetables from your closest regional market.</span>
+            </div>
+            <button class="btn-pledge-action" data-tip-id="tip-5" aria-label="Pledge to choose local products">
+              <span class="pledge-icon">🌱</span>
+              <span class="pledge-text">I'll Try This</span>
+            </button>
+          </article>
+
+          <!-- Tip 6: Reduce food waste -->
+          <article class="tip-card" data-category="consumption">
+            <div class="tip-top-meta">
+              <span class="tip-category-pill">Food & Shopping</span>
+              <span class="tip-impact-badge high">High Impact</span>
+            </div>
+            <div class="tip-icon-row">
+              <div class="tip-icon-box">
+                <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                  <line x1="9" y1="9" x2="9.01" y2="9"/>
+                  <line x1="15" y1="9" x2="15.01" y2="9"/>
+                </svg>
+              </div>
+              <h3 class="tip-title">Reduce Food Waste</h3>
+            </div>
+            <p class="tip-desc">
+              Plan weekly meals before grocery runs, learn smart refrigerator organization, and transform leftovers or veggie scraps into flavorful broths.
+            </p>
+            <div class="tip-action-box">
+              <span class="action-label">Quick Action:</span>
+              <span class="action-text">Dedicate a "Use First" basket in your fridge for ripening produce.</span>
+            </div>
+            <button class="btn-pledge-action" data-tip-id="tip-6" aria-label="Pledge to reduce food waste">
+              <span class="pledge-icon">🌱</span>
+              <span class="pledge-text">I'll Try This</span>
+            </button>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         6. IMPACT SECTION
+         ======================================================================= -->
+    <section class="impact-section section-padding bg-dark text-light" id="impact" aria-labelledby="impact-heading">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-tag tag-light">
+            <span class="tag-icon">📊</span> Fictional Platform Metrics
+          </div>
+          <h2 class="section-title text-white" id="impact-heading">
+            Our Growing <span class="text-gradient-light">Community Impact</span>
+          </h2>
+          <p class="section-subtitle text-light-muted">
+            Demonstrating how thousands of individual micro-actions combine into measurable positive environmental progress.
+          </p>
+        </div>
+
+        <div class="impact-grid">
+          <!-- Stat 1: 10K+ People Reached -->
+          <div class="stat-card">
+            <div class="stat-icon-wrap">
+              <svg viewBox="0 0 24 24" width="30" height="30" stroke="currentColor" stroke-width="2" fill="none">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <div class="stat-counter-wrapper">
+              <span class="counter-number" data-target="10000" data-suffix="K+" data-divisor="1000">10K+</span>
+            </div>
+            <h3 class="stat-title">People Reached</h3>
+            <p class="stat-desc">Learners actively exploring sustainable lifestyle guides through our demo platform.</p>
+          </div>
+
+          <!-- Stat 2: 25K+ Sustainable Actions -->
+          <div class="stat-card">
+            <div class="stat-icon-wrap">
+              <svg viewBox="0 0 24 24" width="30" height="30" stroke="currentColor" stroke-width="2" fill="none">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+            </div>
+            <div class="stat-counter-wrapper">
+              <span class="counter-number" data-target="25000" data-suffix="K+" data-divisor="1000">25K+</span>
+            </div>
+            <h3 class="stat-title">Sustainable Actions</h3>
+            <p class="stat-desc">Everyday eco-friendly pledges and habit milestones logged across households.</p>
+          </div>
+
+          <!-- Stat 3: 50+ Community Initiatives -->
+          <div class="stat-card">
+            <div class="stat-icon-wrap">
+              <svg viewBox="0 0 24 24" width="30" height="30" stroke="currentColor" stroke-width="2" fill="none">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                <line x1="12" y1="22.08" x2="12" y2="12"></line>
+              </svg>
+            </div>
+            <div class="stat-counter-wrapper">
+              <span class="counter-number" data-target="50" data-suffix="+">50+</span>
+            </div>
+            <h3 class="stat-title">Community Initiatives</h3>
+            <p class="stat-desc">Neighborhood cleanups, seed exchanges, and local zero-waste workshops organized.</p>
+          </div>
+
+          <!-- Stat 4: 80% Positive Feedback -->
+          <div class="stat-card">
+            <div class="stat-icon-wrap">
+              <svg viewBox="0 0 24 24" width="30" height="30" stroke="currentColor" stroke-width="2" fill="none">
+                <path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"></path>
+              </svg>
+            </div>
+            <div class="stat-counter-wrapper">
+              <span class="counter-number" data-target="80" data-suffix="%">80%</span>
+            </div>
+            <h3 class="stat-title">Positive Feedback</h3>
+            <p class="stat-desc">Community members reporting sustained habit consistency after 30 days of guidance.</p>
+          </div>
+        </div>
+
+        <div class="impact-disclaimer-tag">
+          <span>* Fictional community metrics designed to illustrate platform capabilities for this demonstration project.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         7. HOW IT WORKS
+         ======================================================================= -->
+    <section class="how-it-works-section section-padding" id="how-it-works" aria-labelledby="how-heading">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-tag">
+            <span class="tag-icon">🗺️</span> Roadmap
+          </div>
+          <h2 class="section-title" id="how-heading">
+            How EcoNest <span class="text-gradient">Works</span>
+          </h2>
+          <p class="section-subtitle">
+            A three-step framework that turns overwhelming climate concepts into practical, stress-free daily habits.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <!-- Step 1: Learn -->
+          <div class="step-card">
+            <div class="step-number-badge">01</div>
+            <div class="step-icon-box">
+              <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor" stroke-width="2" fill="none">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+              </svg>
+            </div>
+            <h3 class="step-title">Learn</h3>
+            <p class="step-desc">
+              Discover practical sustainability information tailored to your dwelling, budget, and daily workflow without feeling overwhelmed by complex jargon.
+            </p>
+            <div class="step-detail-pill">Bite-sized knowledge</div>
+          </div>
+
+          <!-- Step Connector Arrow 1 -->
+          <div class="step-connector" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </div>
+
+          <!-- Step 2: Act -->
+          <div class="step-card featured-step">
+            <div class="step-number-badge">02</div>
+            <div class="step-icon-box">
+              <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor" stroke-width="2" fill="none">
+                <polyline points="9 11 12 14 22 4"></polyline>
+                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+              </svg>
+            </div>
+            <h3 class="step-title">Act</h3>
+            <p class="step-desc">
+              Choose simple actions that fit your lifestyle. Start with one micro-habit, practice it for a week, and build momentum at your own comfortable pace.
+            </p>
+            <div class="step-detail-pill">Direct habit implementation</div>
+          </div>
+
+          <!-- Step Connector Arrow 2 -->
+          <div class="step-connector" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </div>
+
+          <!-- Step 3: Inspire -->
+          <div class="step-card">
+            <div class="step-number-badge">03</div>
+            <div class="step-icon-box">
+              <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor" stroke-width="2" fill="none">
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+              </svg>
+            </div>
+            <h3 class="step-title">Inspire</h3>
+            <p class="step-desc">
+              Share your progress, exchange tips with friends, and encourage others in your local community to embrace eco-friendly practices.
+            </p>
+            <div class="step-detail-pill">Community multiplier effect</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         8. TESTIMONIALS
+         ======================================================================= -->
+    <section class="testimonials-section section-padding bg-subtle" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-tag">
+            <span class="tag-icon">💬</span> Community Stories
+          </div>
+          <h2 class="section-title" id="testimonials-heading">
+            Stories from <span class="text-gradient">Green Champions</span>
+          </h2>
+          <p class="section-subtitle">
+            Read how fictional community members applied EcoNest principles to create realistic, lasting eco-friendly habits.
+          </p>
+          <div class="demo-fictional-badge">
+            <span>Sample / Fictitious Testimonials for Demo Project</span>
+          </div>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- Testimonial 1 -->
+          <article class="testimonial-card">
+            <div class="testimonial-rating" aria-label="5 out of 5 stars">
+              ★★★★★
+            </div>
+            <blockquote class="testimonial-quote">
+              "As a college student on a tight budget, I always assumed eco-friendly meant expensive. EcoNest showed me that simple steps like thrifted repairs and meal planning actually saved me money."
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">
+                <span>SL</span>
+              </div>
+              <div class="author-info">
+                <h4 class="author-name">Sophia Lin</h4>
+                <p class="author-role">University Student & Dorm Resident</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Testimonial 2 -->
+          <article class="testimonial-card featured-testimonial">
+            <div class="testimonial-rating" aria-label="5 out of 5 stars">
+              ★★★★★
+            </div>
+            <blockquote class="testimonial-quote">
+              "Our family started with the 5-minute shower challenge and countertop composting. Six months in, we have cut our trash output in half and our kids love tracking our weekly green habits!"
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">
+                <span>MR</span>
+              </div>
+              <div class="author-info">
+                <h4 class="author-name">Marcus & Elena Reed</h4>
+                <p class="author-role">Family of Four & Urban Gardeners</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Testimonial 3 -->
+          <article class="testimonial-card">
+            <div class="testimonial-rating" aria-label="5 out of 5 stars">
+              ★★★★★
+            </div>
+            <blockquote class="testimonial-quote">
+              "The practical approach here is refreshing. No eco-guilt or unrealistic demands—just clear, step-by-step guides on cycling routes and conscious electronics care that work seamlessly."
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">
+                <span>AK</span>
+              </div>
+              <div class="author-info">
+                <h4 class="author-name">Aarav Kapoor</h4>
+                <p class="author-role">Software Engineer & Commuter</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         9. FAQ SECTION
+         ======================================================================= -->
+    <section class="faq-section section-padding" id="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-tag">
+            <span class="tag-icon">❓</span> Common Inquiries
+          </div>
+          <h2 class="section-title" id="faq-heading">
+            Frequently Asked <span class="text-gradient">Questions</span>
+          </h2>
+          <p class="section-subtitle">
+            Find quick answers to common questions about beginning your sustainable living journey.
+          </p>
+        </div>
+
+        <div class="faq-accordion-container" id="faq-accordion">
+          
+          <!-- FAQ Item 1 -->
+          <div class="faq-item">
+            <button class="faq-question" id="faq-q1" aria-expanded="false" aria-controls="faq-a1">
+              <span class="question-text">Why are small everyday changes effective?</span>
+              <span class="faq-toggle-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none">
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer" id="faq-a1" role="region" aria-labelledby="faq-q1">
+              <div class="answer-inner">
+                <p>
+                  While individual habits like turning off taps or carrying a reusable tote bag may seem minor in isolation, their strength lies in collective momentum. When millions of people consistently reduce waste and conserve energy, demand shifts, emissions decrease, and societal norms evolve toward long-term environmental balance.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 2 -->
+          <div class="faq-item">
+            <button class="faq-question" id="faq-q2" aria-expanded="false" aria-controls="faq-a2">
+              <span class="question-text">Is sustainable living more expensive?</span>
+              <span class="faq-toggle-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none">
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer" id="faq-a2" role="region" aria-labelledby="faq-q2">
+              <div class="answer-inner">
+                <p>
+                  Not at all! In fact, true sustainability often lowers everyday living expenses. Cooking with whole ingredients, reducing food waste, mending clothing, conserving electricity, and avoiding impulse purchases keep more money in your pocket while reducing your environmental footprint.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 3 -->
+          <div class="faq-item">
+            <button class="faq-question" id="faq-q3" aria-expanded="false" aria-controls="faq-a3">
+              <span class="question-text">How can college students or renters adopt eco-friendly habits?</span>
+              <span class="faq-toggle-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none">
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer" id="faq-a3" role="region" aria-labelledby="faq-q3">
+              <div class="answer-inner">
+                <p>
+                  Renters and students can make substantial progress without major structural modifications: switch to energy-efficient LED bulbs (and take them when moving), utilize countertop indoor compost bins, walk or bike for short trips, wash clothes in cold water, and choose thrifted furniture and decor.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 4 -->
+          <div class="faq-item">
+            <button class="faq-question" id="faq-q4" aria-expanded="false" aria-controls="faq-a4">
+              <span class="question-text">What is the quickest way to reduce household plastic waste?</span>
+              <span class="faq-toggle-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none">
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer" id="faq-a4" role="region" aria-labelledby="faq-q4">
+              <div class="answer-inner">
+                <p>
+                  Start with the "Big Four": replace single-use plastic bottles with a durable flask, bring your own shopping bags, switch from liquid soaps in plastic jugs to solid soap/shampoo bars, and use reusable silicone covers or beeswax wraps instead of plastic cling wrap.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 5 -->
+          <div class="faq-item">
+            <button class="faq-question" id="faq-q5" aria-expanded="false" aria-controls="faq-a5">
+              <span class="question-text">How does EcoNest track and share sustainable habits?</span>
+              <span class="faq-toggle-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none">
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer" id="faq-a5" role="region" aria-labelledby="faq-q5">
+              <div class="answer-inner">
+                <p>
+                  EcoNest allows users to pledge micro-actions across our daily tips catalogue, calculate estimated carbon savings, and access clear step-by-step guides. In this interactive demo, you can click "I'll Try This" on any tip to immediately log your sample habit.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         10. CALL TO ACTION (CTA)
+         ======================================================================= -->
+    <section class="cta-section" id="cta" aria-labelledby="cta-heading">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="cta-content">
+            <div class="cta-badge">🚀 Take The First Step</div>
+            <h2 class="cta-title" id="cta-heading">Ready to Make a Difference?</h2>
+            <p class="cta-subtitle">
+              Start with one small change today. Join thousands of individuals proving that mindful everyday choices shape a greener tomorrow.
+            </p>
+            <div class="cta-action-row">
+              <button class="btn btn-cta-light btn-lg" id="cta-start-modal-btn">
+                Get Started
+                <svg viewBox="0 0 20 20" fill="currentColor" width="18" height="18" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/>
+                </svg>
+              </button>
+              <a href="#contact" class="btn btn-cta-outline btn-lg">Contact Our Team</a>
+            </div>
+          </div>
+          
+          <div class="cta-floating-art" aria-hidden="true">
+            <div class="art-leaf-1">🌿</div>
+            <div class="art-leaf-2">🌱</div>
+            <div class="art-leaf-3">🌍</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         11. CONTACT SECTION
+         ======================================================================= -->
+    <section class="contact-section section-padding bg-subtle" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-tag">
+            <span class="tag-icon">📬</span> Get In Touch
+          </div>
+          <h2 class="section-title" id="contact-heading">
+            Connect with the <span class="text-gradient">EcoNest Team</span>
+          </h2>
+          <p class="section-subtitle">
+            Have questions, ideas, or feedback on our sustainability guides? Send us a message below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left Column: Contact Information Cards -->
+          <div class="contact-info-column">
+            <div class="info-card">
+              <h3 class="info-card-title">Fictional Demo Contact Information</h3>
+              <p class="info-card-desc">
+                EcoNest is a fictional brand created as an internship assignment demonstrating AI-powered web development. Below are mock demonstration channels:
+              </p>
+
+              <div class="info-items-list">
+                <div class="info-item">
+                  <div class="info-icon-box">
+                    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none">
+                      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                      <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                  </div>
+                  <div>
+                    <span class="info-label">Email Inquiries (Fictional)</span>
+                    <a href="mailto:hello@econest.example" class="info-value">hello@econest.example</a>
+                  </div>
+                </div>
+
+                <div class="info-item">
+                  <div class="info-icon-box">
+                    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                  </div>
+                  <div>
+                    <span class="info-label">Phone Support (Demo)</span>
+                    <a href="tel:+001234567890" class="info-value">+00 12345 67890</a>
+                  </div>
+                </div>
+
+                <div class="info-item">
+                  <div class="info-icon-box">
+                    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                  </div>
+                  <div>
+                    <span class="info-label">Demo Headquarters</span>
+                    <span class="info-value">123 Green Horizon Way, Eco City, EC 54321</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Notice box -->
+              <div class="info-notice-box">
+                <span class="notice-icon">⚠️</span>
+                <p>These contact points are non-functional demonstration placeholders for the internship showcase.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Contact Form -->
+          <div class="contact-form-column">
+            <div class="form-container-card">
+              <h3 class="form-heading">Send a Message</h3>
+              <p class="form-subtext">Fill in the fields below to test the client-side validation.</p>
+
+              <form class="contact-form" id="contact-form" novalidate>
+                <!-- Form Feedback Status Banner -->
+                <div class="form-status-banner" id="form-status-banner" role="alert" aria-live="polite" hidden></div>
+
+                <!-- Field 1: Name -->
+                <div class="form-group" id="group-name">
+                  <label for="contact-name" class="form-label">
+                    Full Name <span class="required-star">*</span>
+                  </label>
+                  <div class="input-wrapper">
+                    <input 
+                      type="text" 
+                      id="contact-name" 
+                      name="name" 
+                      class="form-input" 
+                      placeholder="e.g. Jane Doe" 
+                      required 
+                      aria-required="true"
+                      aria-describedby="name-error"
+                    />
+                    <span class="field-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                      </svg>
+                    </span>
+                  </div>
+                  <span class="form-error-msg" id="name-error">Please enter your full name (minimum 2 characters).</span>
+                </div>
+
+                <!-- Field 2: Email -->
+                <div class="form-group" id="group-email">
+                  <label for="contact-email" class="form-label">
+                    Email Address <span class="required-star">*</span>
+                  </label>
+                  <div class="input-wrapper">
+                    <input 
+                      type="email" 
+                      id="contact-email" 
+                      name="email" 
+                      class="form-input" 
+                      placeholder="e.g. jane@example.com" 
+                      required 
+                      aria-required="true"
+                      aria-describedby="email-error"
+                    />
+                    <span class="field-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                        <polyline points="22,6 12,13 2,6"></polyline>
+                      </svg>
+                    </span>
+                  </div>
+                  <span class="form-error-msg" id="email-error">Please enter a valid email address (e.g. name@domain.com).</span>
+                </div>
+
+                <!-- Field 3: Subject -->
+                <div class="form-group" id="group-subject">
+                  <label for="contact-subject" class="form-label">
+                    Subject <span class="required-star">*</span>
+                  </label>
+                  <div class="input-wrapper">
+                    <select id="contact-subject" name="subject" class="form-select" required aria-required="true" aria-describedby="subject-error">
+                      <option value="" disabled selected>Select an inquiry topic...</option>
+                      <option value="general">General Sustainability Inquiry</option>
+                      <option value="solutions">Solutions & Guides Question</option>
+                      <option value="community">Community Initiatives & Volunteering</option>
+                      <option value="feedback">Website Feedback & Suggestions</option>
+                    </select>
+                    <span class="field-icon select-caret" aria-hidden="true">
+                      <svg viewBox="0 0 20 20" fill="currentColor" width="18" height="18">
+                        <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/>
+                      </svg>
+                    </span>
+                  </div>
+                  <span class="form-error-msg" id="subject-error">Please select a subject topic from the dropdown.</span>
+                </div>
+
+                <!-- Field 4: Message -->
+                <div class="form-group" id="group-message">
+                  <div class="label-row">
+                    <label for="contact-message" class="form-label">
+                      Your Message <span class="required-star">*</span>
+                    </label>
+                    <span class="char-count" id="char-counter">0 / 500</span>
+                  </div>
+                  <div class="input-wrapper">
+                    <textarea 
+                      id="contact-message" 
+                      name="message" 
+                      class="form-textarea" 
+                      rows="4" 
+                      maxlength="500"
+                      placeholder="Type your question or thoughts here..." 
+                      required 
+                      aria-required="true"
+                      aria-describedby="message-error"
+                    ></textarea>
+                  </div>
+                  <span class="form-error-msg" id="message-error">Please write a message with at least 10 characters.</span>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="btn btn-primary btn-block btn-submit" id="form-submit-btn">
+                  <span class="btn-text">Send Message</span>
+                  <span class="btn-spinner" aria-hidden="true"></span>
+                  <svg class="btn-send-icon" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                  </svg>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================================
+       12. FOOTER
+       ========================================================================= -->
+  <footer class="site-footer" id="site-footer">
+    <div class="container">
+      <div class="footer-main-grid">
+        
+        <!-- Col 1: Brand & About -->
+        <div class="footer-col footer-col-brand">
+          <a href="#home" class="brand-logo footer-logo" aria-label="EcoNest Home">
+            <span class="logo-icon-wrapper" aria-hidden="true">
+              <svg class="logo-icon" viewBox="0 0 32 32" fill="none">
+                <path d="M16 28C16 28 6 22 6 13C6 8.5 9.5 5 14.5 5C15 5 15.6 5.1 16 5.3C16.4 5.1 17 5 17.5 5C22.5 5 26 8.5 26 13C26 22 16 28 16 28Z" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M16 26V11" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="brand-name">Eco<span class="brand-accent">Nest</span></span>
+          </a>
+          <p class="footer-bio">
+            EcoNest empowers individuals and families with realistic, accessible solutions for everyday sustainable living. Small changes make a greener world.
+          </p>
+          <div class="demo-academic-pill">
+            <span>Internship Project Showcase</span>
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About EcoNest</a></li>
+            <li><a href="#impact">Our Impact</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#testimonials">Community Stories</a></li>
+            <li><a href="#faq">Frequently Asked Questions</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Solutions -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Solutions & Tips</h3>
+          <ul class="footer-links-list">
+            <li><a href="#solutions">Sustainable Home</a></li>
+            <li><a href="#solutions">Eco-Friendly Travel</a></li>
+            <li><a href="#solutions">Responsible Consumption</a></li>
+            <li><a href="#solutions">Waste Reduction</a></li>
+            <li><a href="#tips">Daily Plastic Reduction</a></li>
+            <li><a href="#tips">Water & Energy Conservation</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Contact & Social -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Connect & Stay Updated</h3>
+          <p class="footer-subtext">Join our mock newsletter for seasonal eco-living reminders.</p>
+          
+          <!-- Mock Newsletter Form -->
+          <form class="footer-newsletter-form" id="newsletter-form" novalidate>
+            <div class="newsletter-input-group">
+              <label for="newsletter-email" class="sr-only">Your email address</label>
+              <input type="email" id="newsletter-email" placeholder="Enter your email" required class="newsletter-input" />
+              <button type="submit" class="btn btn-primary btn-newsletter" aria-label="Subscribe to newsletter">
+                <svg viewBox="0 0 20 20" fill="currentColor" width="16" height="16" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/>
+                </svg>
+              </button>
+            </div>
+            <span class="newsletter-feedback" id="newsletter-feedback"></span>
+          </form>
+
+          <!-- Social Icons (Accessible SVGs) -->
+          <div class="footer-socials">
+            <span class="socials-label">Follow Demo Community:</span>
+            <div class="social-links-row">
+              <a href="#site-footer" class="social-link" aria-label="EcoNest on Twitter / X">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                </svg>
+              </a>
+              <a href="#site-footer" class="social-link" aria-label="EcoNest on Instagram">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+              </a>
+              <a href="#site-footer" class="social-link" aria-label="EcoNest on LinkedIn">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                  <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                </svg>
+              </a>
+              <a href="#site-footer" class="social-link" aria-label="EcoNest on GitHub">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom Bar -->
+      <div class="footer-bottom">
+        <p class="copyright-text">
+          &copy; <span id="current-year">2026</span> <strong>EcoNest – Sustainable Living</strong>. All rights reserved. Created as an original internship demonstration project.
+        </p>
+        <div class="footer-bottom-links">
+          <a href="#about">Privacy Notice</a>
+          <span class="sep">•</span>
+          <a href="#about">Terms of Use</a>
+          <span class="sep">•</span>
+          <a href="#about">Accessibility</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       MODALS & FLOATING UTILITIES
+       ========================================================================= -->
+
+  <!-- Interactive Dynamic Modal (Solutions Details & Starter Eco Pledge) -->
+  <div class="modal-backdrop" id="generic-modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-card">
+      <button class="modal-close-btn" id="modal-close-btn" aria-label="Close dialog window">
+        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div class="modal-body" id="modal-body-content">
+        <!-- Injected dynamically via script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <!-- Back to Top Floating Button -->
+  <button class="back-to-top-btn" id="back-to-top-btn" aria-label="Back to top of page" title="Back to top">
+    <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2.5" fill="none">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
